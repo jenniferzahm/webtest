@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bootstrap Page</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJ" crossorigin="anonymous">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand" href="#">MySite</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="bg-light py-5">
+      <div class="container py-5">
+        <div class="row align-items-center">
+          <div class="col-lg-7">
+            <h1 class="display-4 fw-bold">Welcome to MySite</h1>
+            <p class="lead text-secondary">A clean, responsive Bootstrap page ready for your next project.</p>
+            <a class="btn btn-primary btn-lg" href="#features">Explore Features</a>
+          </div>
+          <div class="col-lg-5 mt-4 mt-lg-0">
+            <div class="card shadow-sm">
+              <div class="card-body p-4">
+                <h2 class="h4 card-title">Get started</h2>
+                <p class="card-text">Use this page as a foundation and customize it with your own content.</p>
+                <button class="btn btn-outline-primary" type="button">Learn More</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container py-5" id="features">
+      <h2 class="text-center mb-4">Features</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100">
+            <div class="card-body">
+              <h3 class="h5 card-title">Responsive</h3>
+              <p class="card-text">Layouts automatically adapt to phones, tablets, and desktops.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100">
+            <div class="card-body">
+              <h3 class="h5 card-title">Modern</h3>
+              <p class="card-text">Built with Bootstrap 5 components and utility classes.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100">
+            <div class="card-body">
+              <h3 class="h5 card-title">Easy to Customize</h3>
+              <p class="card-text">Simple HTML structure makes changes quick and straightforward.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-dark text-white py-5" id="about">
+      <div class="container text-center">
+        <h2>About</h2>
+        <p class="lead mb-0">A responsive Bootstrap starter page for your ideas.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-4 text-center text-secondary">
+    <div class="container">
+      <small>&copy; 2026 MySite. All rights reserved.</small>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-1HwE8T2uoCrrcY5MoGm6dOq8wmSRS5HKu8x6ePfP1E9O7IuHhQ8P5uUQmD9sQ" crossorigin="anonymous"></script>
+</body>
+</html>
